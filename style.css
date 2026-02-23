@@ -1,0 +1,12 @@
+
+td{
+    border: 1px solid black;
+    padding: 5px;
+}
+#heading{
+    background-color:blue;
+    color: white;
+}
+.student{
+    background-color: lightgray;
+}
